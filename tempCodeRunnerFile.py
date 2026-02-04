@@ -1,0 +1,2 @@
+
+a.insert(i,c)
